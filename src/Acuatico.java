@@ -9,7 +9,7 @@ public class Acuatico extends Vehiculo {
 
     @Override
     public String toString() {
-        return "Acuatico [metrosEslora=" + metrosEslora + "]";
+        return "submarino [metrosEslora=" + metrosEslora + "]";
     }
 
 }
